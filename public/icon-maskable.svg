@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="goldMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd074" />
+      <stop offset="50%" stop-color="#c59b27" />
+      <stop offset="100%" stop-color="#9e7814" />
+    </linearGradient>
+    <linearGradient id="noorMask" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#f3df99" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#c59b27" stop-opacity="0.18" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#085032" />
+  <g transform="translate(256 256) scale(0.84) translate(-256 -256)">
+    <circle cx="256" cy="248" r="196" fill="none" stroke="url(#goldMask)" stroke-width="8" />
+    <circle cx="256" cy="248" r="176" fill="none" stroke="url(#goldMask)" stroke-width="3.5" stroke-opacity="0.8" />
+    <polygon points="256,88 398,176 398,320 256,408 114,320 114,176" fill="none" stroke="url(#goldMask)" stroke-width="4" stroke-opacity="0.7" />
+    <path d="M 272 132 A 84 84 0 1 0 326 266 A 68 68 0 1 1 272 132 Z" fill="url(#goldMask)" />
+    <path d="M 256 154 C 242 172 214 188 214 218 L 298 218 C 298 188 270 172 256 154 Z" fill="#0f5132" stroke="url(#goldMask)" stroke-width="5" />
+    <line x1="256" y1="126" x2="256" y2="154" stroke="url(#goldMask)" stroke-width="4.5" stroke-linecap="round" />
+    <polygon points="256,110 259,119 268,119 261,124 263,133 256,128 249,133 251,124 244,119 253,119" fill="#ebd074" />
+    <polygon points="222,220 290,220 340,286 172,286" fill="url(#noorMask)" />
+    <path d="M 152 294 L 256 322 L 360 294 L 340 256 L 256 280 L 172 256 Z" fill="#faf7f0" stroke="url(#goldMask)" stroke-width="6" stroke-linejoin="round" />
+    <line x1="256" y1="280" x2="256" y2="322" stroke="#c59b27" stroke-width="5" />
+    <rect x="148" y="340" width="216" height="68" rx="8" fill="url(#goldMask)" stroke="#085032" stroke-width="3" />
+    <text x="256" y="374" text-anchor="middle" font-family="serif" font-size="28" font-weight="700" fill="#083d25">جنت کا سفر</text>
+    <text x="256" y="398" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" letter-spacing="1.6" fill="#083d25">JANNAT KA SAFAR</text>
+  </g>
+</svg>

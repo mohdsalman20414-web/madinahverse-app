@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MadinahVerse</title>
+    <meta
+      name="description"
+      content="A clean, serene daily Islamic companion Progressive Web App for remembrance, Quran, worship, and reflection."
+    />
+    <meta property="og:title" content="MadinahVerse" />
+    <meta
+      property="og:description"
+      content="A clean, serene daily Islamic companion Progressive Web App for remembrance, Quran, worship, and reflection."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0f5132" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="MadinahVerse" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('jks_theme');
+          var valid =
+            t === 'light' ||
+            t === 'dark' ||
+            t === 'black' ||
+            t === 'white-gold' ||
+            t === 'royal-blue' ||
+            t === 'custom';
+          var mode = valid ? t : 'light';
+          var root = document.documentElement;
+          root.dataset.theme = mode;
+
+          var customRaw = localStorage.getItem('jks_custom_theme');
+          var custom = customRaw ? JSON.parse(customRaw) : null;
+          var isDark =
+            mode === 'dark' ||
+            mode === 'black' ||
+            (mode === 'custom' && custom && custom.baseSurface === 'dark');
+
+          if (isDark) {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+
+          var lang = localStorage.getItem('jks_language');
+          if (lang) {
+            root.lang = lang;
+            root.dir = lang === 'ur' || lang === 'ar' ? 'rtl' : 'ltr';
+          }
+
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            var color = '#0f5132';
+            if (mode === 'black') color = '#000000';
+            else if (mode === 'dark') color = '#0d1512';
+            else if (mode === 'white-gold') color = '#8f6708';
+            else if (mode === 'royal-blue') color = '#143c8c';
+            else if (mode === 'custom' && custom && custom.accentHex) color = custom.accentHex;
+            meta.setAttribute('content', color);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased selection:bg-brand selection:text-on-brand">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
