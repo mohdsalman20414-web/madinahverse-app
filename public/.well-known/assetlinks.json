@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "studio.ai.jannat_ka_safar.twa",
+      "sha256_cert_fingerprints": [
+        "57:CF:E1:A8:0D:3F:2A:5D:40:F1:12:B1:82:E8:7C:05:07:63:2A:27:27:6B:D5:AC:EF:B5:E6:88:5B:28:38:81"
+      ]
+    }
+  }
+]
